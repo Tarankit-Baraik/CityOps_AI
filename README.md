@@ -20,7 +20,7 @@
 
 **Promo Video**
 
-https://github.com/user-attachments/assets/2e62d6ba-ef40-407f-860c-a2b4e54d375d
+https://github.com/user-attachments/assets/4ba9caf2-00e3-422f-96e2-e22d57ca5375
 
 **Walkthrough Video**
 
