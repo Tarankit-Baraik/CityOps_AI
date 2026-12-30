@@ -26,7 +26,7 @@ https://github.com/user-attachments/assets/4ba9caf2-00e3-422f-96e2-e22d57ca5375
 
 Timeline: 0:06 Home • 0:16 Map • 0:30 Triage • 0:44 Assistant • 1:00 Analytics • 1:16 Data quality • 1:26 Model evaluation
 
-https://github.com/user-attachments/assets/054a2eec-13b9-4439-82ba-53328166796b
+https://github.com/user-attachments/assets/82176065-317c-44fa-adcd-962354cb2b77
 
 <img src="docs/readme/strip-noise.svg" width="100%" alt="">
 
